@@ -1,7 +1,7 @@
 # ms-sucursales
 
 **Perfulandia SPA — Microservicio de Gestión de Sucursales**
-DSY1103 Desarrollo FullStack 1 · Evaluación Final Transversal · 2025
+DSY1103 Desarrollo FullStack 1 · Evaluación Final Transversal · 2026
 
 ---
 
